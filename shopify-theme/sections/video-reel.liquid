@@ -1,0 +1,28 @@
+<section class="section container">
+  <div class="video-card">
+    <div>
+      <h2>{{ section.settings.heading }}</h2>
+      <p>{{ section.settings.subheading }}</p>
+    </div>
+    <div class="video-frame">
+      <div class="video-placeholder">
+        {% if section.settings.image != blank %}
+          <img src="{{ section.settings.image | image_url }}" alt="Reel" />
+        {% endif %}
+        <span>Play Reel</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Video Reel",
+  "settings": [
+    {"type": "text", "id": "heading", "label": "Heading", "default": "Watch The Saree Reel"},
+    {"type": "text", "id": "subheading", "label": "Subheading", "default": "Replace with a 10-20 sec reel for higher conversions."},
+    {"type": "image_picker", "id": "image", "label": "Poster Image"}
+  ],
+  "presets": [{"name": "Video Reel"}]
+}
+{% endschema %}

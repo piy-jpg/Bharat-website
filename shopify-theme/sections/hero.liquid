@@ -1,0 +1,36 @@
+<section class="hero container">
+  <div class="hero-card">
+    <h1>{{ section.settings.heading }}</h1>
+    <p>{{ section.settings.subheading }}</p>
+    <div style="margin-top:16px; display:flex; gap:12px; flex-wrap:wrap;">
+      <a class="btn" href="{{ section.settings.cta_link }}">{{ section.settings.cta_label }}</a>
+      <a class="btn secondary" href="{{ section.settings.secondary_link }}">{{ section.settings.secondary_label }}</a>
+    </div>
+    <div style="margin-top:20px; display:flex; gap:16px; flex-wrap:wrap; font-size:14px;">
+      <div>4.8★ Rated by 12k+ customers</div>
+      <div>Ships in 24-48 hrs</div>
+      <div>Premium saree box</div>
+    </div>
+    <div style="margin-top:16px;" data-orders-counter>9,650+ orders delivered this month</div>
+  </div>
+  <div class="hero-visual">
+    <img src="{{ section.settings.image | image_url }}" alt="Hero" />
+    <div class="ribbon">{{ section.settings.ribbon }}</div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero",
+  "settings": [
+    {"type": "text", "id": "heading", "label": "Heading", "default": "Drape the Royal Heritage"},
+    {"type": "text", "id": "subheading", "label": "Subheading", "default": "New wedding edit with handcrafted zari and timeless South Indian silhouettes."},
+    {"type": "text", "id": "cta_label", "label": "CTA Label", "default": "Shop Collection"},
+    {"type": "url", "id": "cta_link", "label": "CTA Link"},
+    {"type": "text", "id": "secondary_label", "label": "Secondary Label", "default": "Wedding Edit"},
+    {"type": "url", "id": "secondary_link", "label": "Secondary Link"},
+    {"type": "image_picker", "id": "image", "label": "Hero Image"},
+    {"type": "text", "id": "ribbon", "label": "Ribbon Text", "default": "Festive Luxe • Up to 45% off"}
+  ]
+}
+{% endschema %}

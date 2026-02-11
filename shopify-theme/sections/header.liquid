@@ -1,0 +1,28 @@
+<div class="top-strip">Free shipping on orders above ₹1999 • Authentic handloom guarantee</div>
+<header class="header">
+  <div class="container nav">
+    <a class="logo" href="{{ routes.root_url }}">
+      <span class="logo-badge"></span>
+      {{ shop.name }}
+    </a>
+    <nav class="nav-links">
+      {% for link in linklists.main-menu.links %}
+        <a href="{{ link.url }}">{{ link.title }}</a>
+      {% endfor %}
+    </nav>
+    <div class="nav-actions">
+      <form action="{{ routes.search_url }}" method="get">
+        <input class="input" type="search" name="q" placeholder="Search sarees" />
+      </form>
+      <a class="btn secondary" href="{{ routes.cart_url }}">Cart (<span data-cart-count>{{ cart.item_count }}</span>)</a>
+      <a class="btn secondary" href="{{ routes.collections_url }}">Wishlist (<span data-wishlist-count>0</span>)</a>
+    </div>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": []
+}
+{% endschema %}

@@ -1,0 +1,34 @@
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>{{ shop.name }}</h3>
+      <p>Luxury handloom sarees curated for weddings, festivities, and everyday elegance.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <p><a href="{{ routes.collections_url }}">All Sarees</a></p>
+      <p><a href="{{ routes.collections_url }}/wedding">Wedding</a></p>
+      <p><a href="{{ routes.collections_url }}/festive">Festive</a></p>
+    </div>
+    <div>
+      <h4>Support</h4>
+      <p><a href="/pages/track-order">Track Order</a></p>
+      <p><a href="/pages/shipping-policy">Shipping Policy</a></p>
+      <p><a href="/pages/refund-policy">Refund & Return</a></p>
+      <p><a href="/pages/privacy-policy">Privacy Policy</a></p>
+      <p><a href="/pages/terms">Terms & Conditions</a></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>{{ shop.email }}</p>
+      <p>+91 90000 00000</p>
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": []
+}
+{% endschema %}

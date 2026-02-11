@@ -1,0 +1,32 @@
+<div class="modal" data-quick-view-modal>
+  <div class="modal-card">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h3 data-quick-title>Quick View</h3>
+      <button class="btn secondary" data-quick-close>Close</button>
+    </div>
+    <div class="modal-grid" style="margin-top:16px;">
+      <img data-quick-image src="{{ 'saree-1.svg' | asset_url }}" alt="Quick view" />
+      <div>
+        <p data-quick-rating></p>
+        <div class="price">
+          <span data-quick-price></span>
+          <del data-quick-mrp></del>
+          <span style="color: var(--brand-3)" data-quick-discount></span>
+        </div>
+        <p>Includes blouse piece and premium saree box.</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px;">
+          <button class="btn" data-quick-add>Add to Cart</button>
+          <a class="btn secondary" data-quick-view href="#">View details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" data-exit-modal>
+  <div class="modal-card exit-card">
+    <h2>Wait! Enjoy 10% Off</h2>
+    <p>Use coupon <strong data-coupon-code>WELCOME10</strong> on checkout for instant savings.</p>
+    <button class="btn" data-exit-close>Continue Shopping</button>
+  </div>
+</div>

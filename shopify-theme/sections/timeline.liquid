@@ -1,0 +1,32 @@
+<section class="section container">
+  <div class="section-title"><h2>{{ section.settings.heading }}</h2></div>
+  <div class="timeline">
+    {% for block in section.blocks %}
+      <div class="panel">
+        <strong>{{ block.settings.city }}</strong>
+        <p>{{ block.settings.days }}</p>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Delivery Timeline",
+  "settings": [
+    {"type": "text", "id": "heading", "label": "Heading", "default": "Delivery Timeline by City"}
+  ],
+  "blocks": [
+    {
+      "type": "city",
+      "name": "City",
+      "settings": [
+        {"type": "text", "id": "city", "label": "City", "default": "Delhi NCR"},
+        {"type": "text", "id": "days", "label": "Days", "default": "2-3 days"}
+      ]
+    }
+  ],
+  "max_blocks": 4,
+  "presets": [{"name": "Delivery Timeline"}]
+}
+{% endschema %}

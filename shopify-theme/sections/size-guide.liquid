@@ -1,0 +1,27 @@
+<section class="container page">
+  <h1>{{ section.settings.heading }}</h1>
+  <div class="panel">
+    {{ section.settings.content }}
+    <table class="table">
+      <thead><tr><th>Size</th><th>Bust (in)</th><th>Waist (in)</th></tr></thead>
+      <tbody>
+        <tr><td>XS</td><td>32</td><td>26</td></tr>
+        <tr><td>S</td><td>34</td><td>28</td></tr>
+        <tr><td>M</td><td>36</td><td>30</td></tr>
+        <tr><td>L</td><td>38</td><td>32</td></tr>
+        <tr><td>XL</td><td>40</td><td>34</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Size Guide",
+  "settings": [
+    {"type": "text", "id": "heading", "label": "Heading", "default": "Size & Blouse Guide"},
+    {"type": "richtext", "id": "content", "label": "Content", "default": "<p>Use a measuring tape to measure bust and waist.</p>"}
+  ],
+  "presets": [{"name": "Size Guide"}]
+}
+{% endschema %}

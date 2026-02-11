@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Bharat Sarees</title>
+  <meta name="description" content="Secure checkout for Bharat Sarees with COD, UPI, and card payments." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="checkout-page">
+  <div class="promo-ticker" data-promo-ticker>Secure checkout • Tap to dismiss</div>
+  <div class="top-strip">Secure checkout • COD available</div>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-badge"></span>
+        Bharat Sarees
+      </a>
+            <nav class="nav-links">
+        <a href="essentials.html">Essentials</a>
+        <a href="ready-to-wear.html">Ready To Wear Sarees</a>
+        <a href="collections.html">Collections</a>
+        <a href="sudathi-gold.html">Bharat Gold</a>
+        <a href="silk-saree-sale.html">Silk Saree Sale</a>
+        <a href="indian-heritage.html">Indian Heritage</a>
+        <a href="sarees-saturday.html">Sarees Saturday</a>
+        <a href="celebrity-sarees.html">Celebrity Sarees</a>
+        <a href="sale.html">Sale</a>
+        <a href="shark-tank.html">Shark Tank</a>
+        <a href="valentines-day.html">Valentine's Day</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle>
+          <span class="theme-icon sun" aria-hidden="true"></span>
+          <span class="theme-icon moon" aria-hidden="true"></span>
+          <span class="theme-dot"></span>
+          <span class="theme-track"></span>
+        </button>
+        
+        <input class="input" type="text" placeholder="Search" data-search />
+        <a class="icon-btn" href="login.html" aria-label="Login">
+  <svg class="icon-user" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5Z" />
+  </svg>
+</a>
+        <a class="btn secondary" href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+        <a class="btn secondary" href="wishlist.html">Wishlist (<span data-wishlist-count>0</span>)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page">
+    <div class="breadcrumbs">Home / Checkout</div>
+    <div class="checkout-stepper">
+      <div class="step active"><span>1</span> Address</div>
+      <div class="step"><span>2</span> Review</div>
+      <div class="step"><span>3</span> Payment</div>
+    </div>
+    <div class="two-col checkout-shell">
+      <form class="sidebar checkout-card" data-checkout-form>
+        <div class="checkout-steps">
+          <button type="button" class="step active" data-step-button="1">
+            <span>1</span> Address
+          </button>
+          <button type="button" class="step" data-step-button="2">
+            <span>2</span> Review
+          </button>
+          <button type="button" class="step" data-step-button="3">
+            <span>3</span> Payment
+          </button>
+        </div>
+
+        <section class="checkout-step active" data-step="1">
+          <h2>Shipping Details</h2>
+          <div class="form-grid">
+            <label class="input-block">First Name<input type="text" name="firstName" required></label>
+            <label class="input-block">Last Name<input type="text" name="lastName" required></label>
+            <label class="input-block">Email<input type="email" name="email" required></label>
+            <label class="input-block">Phone<input type="tel" name="phone" required></label>
+            <label class="input-block" style="grid-column: 1 / -1;">Address<input type="text" name="address" required></label>
+            <label class="input-block">City<input type="text" name="city" required></label>
+            <label class="input-block">State<input type="text" name="state" required></label>
+            <label class="input-block">PIN Code<input type="text" name="pincode" required></label>
+          </div>
+          <div class="checkout-actions">
+            <button class="btn" type="button" data-step-next="2">Continue to Payment</button>
+          </div>
+        </section>
+
+        <section class="checkout-step" data-step="2">
+          <h2>Review & Place Order</h2>
+          <div class="panel" data-checkout-review>
+            Review your address and payment details here.
+          </div>
+          <label class="input-block">
+            <input type="checkbox" required> I confirm the details and payment method.
+          </label>
+          <label class="input-block">Notes
+            <textarea rows="3" name="notes" placeholder="Delivery instructions"></textarea>
+          </label>
+          <div class="checkout-actions">
+            <button class="btn secondary" type="button" data-step-prev="1">Back</button>
+            <button class="btn" type="button" data-step-next="3">Continue to Payment</button>
+          </div>
+        </section>
+
+        <section class="checkout-step" data-step="3">
+          <h2>Payment Options</h2>
+          <div class="payment-shell">
+            <div class="payment-sidebar">
+              <div class="payment-sidebar-title">Available Methods</div>
+              <button type="button" class="payment-tile active" data-payment-pick="UPI">UPI</button>
+              <button type="button" class="payment-tile" data-payment-pick="Credit/Debit Card">Card</button>
+              <button type="button" class="payment-tile" data-payment-pick="Cash on Delivery">Cash on Delivery</button>
+              
+            </div>
+            <div class="payment-content">
+
+              <label class="input-block">Payment Method – Recommended
+                <select name="paymentMethod" data-payment-method required>
+                  <option>UPI</option>
+                  <option>Credit/Debit Card</option>
+                  <option>Cash on Delivery</option>
+                  
+                </select>
+              </label>
+
+              <div class="payment-panel">
+                <h4>Saved Payment Methods</h4>
+                <div class="saved-methods">
+                  <label><input type="radio" name="savedCard"> HDFC •••• 4141 (Exp 08/27)</label>
+                  <label><input type="radio" name="savedCard"> ICICI •••• 9921 (Exp 11/26)</label>
+                </div>
+              </div>
+
+              
+
+              <div class="payment-panel cod-panel">
+                <h4>Cash on Delivery (COD)</h4>
+                <p>OTP verification required before dispatch.</p>
+                <div class="form-grid">
+                  <label class="input-block">Mobile OTP<input type="text" placeholder="Enter OTP"></label>
+                  <button type="button" class="btn secondary">Send OTP</button>
+                </div>
+              </div>
+
+              <div class="upi-panel" data-upi-panel style="display:none;">
+                <div class="upi-panel-header">
+                  <div class="upi-title">
+                    <span class="upi-tag">Recommended</span>
+                    <h4>UPI Payment</h4>
+                    <p>Enter your UPI ID to pay instantly.</p>
+                  </div>
+                  <div class="upi-amount">
+                    <span>Amount Payable</span>
+                    <strong data-upi-amount>₹0</strong>
+                  </div>
+                </div>
+                <div class="upi-panel-body">
+                  <div class="upi-details">
+                    <div class="upi-choice">
+                      <div class="upi-choice-title">UPI Apps</div>
+                      <button type="button" class="chip" data-upi-provider="paytm">Paytm</button>
+                      <button type="button" class="chip" data-upi-provider="phonepe">PhonePe</button>
+                      <button type="button" class="chip" data-upi-provider="upi">Other UPI</button>
+                    </div>
+                    <label class="input-block">Your UPI ID
+                      <input class="input" type="text" value="7300212948@ptaxis" placeholder="name@bank" data-upi-vpa />
+                    </label>
+                    <button class="btn" type="button" data-upi-pay>Pay Now</button>
+                    <div class="upi-note">Your order will be confirmed after successful payment. Dispatch details will be shared with you soon on WhatsApp.</div>
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="checkout-actions">
+                <button class="btn secondary" type="button" data-step-prev="2">Back</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </form>
+      <div class="price-card order-summary">
+        <h2>Price Details</h2>
+        <div data-checkout-summary></div>
+        <hr style="border:none; border-top:1px solid rgba(36,27,22,0.1); margin:16px 0" />
+        <div class="price-row"><span>Subtotal</span><strong data-subtotal>₹0</strong></div>
+        <div class="price-row"><span>Shipping</span><strong data-shipping>Free</strong></div>
+        <div class="price-row"><span>Discount (<span data-coupon-code></span>)</span><strong data-discount>- ₹0</strong></div>
+        <div class="price-row total"><span>Total Amount</span><strong data-total>₹0</strong></div>
+        <div class="notice" style="margin-top:16px">Your sarees are insured in transit and packed in luxury boxes.</div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Bharat Sarees</h3>
+        <p>Luxury handloom sarees curated for weddings, festivities, and everyday elegance.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <p><a href="collection.html">All Sarees</a></p>
+        <p><a href="collection.html#category=Wedding">Wedding</a></p>
+        <p><a href="collection.html#category=Festive">Festive</a></p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <p><a href="privacy-policy.html">Privacy Policy</a></p>
+        <p><a href="terms.html">Terms & Conditions</a></p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>care@bharatsarees.in</p>
+        <p>+91 90000 00000</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating">
+    <a href="https://web.whatsapp.com/send?phone=919000000000" target="_blank" rel="noreferrer">WhatsApp</a>
+    <button class="back-to-top" data-back-to-top>Back to Top</button>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "sections": {
+    "hero": {"type": "hero", "settings": {}},
+    "why": {"type": "why-choose", "settings": {}},
+    "categories": {"type": "category-row", "settings": {}},
+    "featured": {"type": "featured-products", "settings": {}},
+    "lookbook": {"type": "lookbook", "settings": {}},
+    "video": {"type": "video-reel", "settings": {}},
+    "reviews": {"type": "reviews", "settings": {}},
+    "testimonials": {"type": "testimonials", "settings": {}},
+    "timeline": {"type": "timeline", "settings": {}},
+    "secure": {"type": "secure-payments", "settings": {}},
+    "newsletter": {"type": "newsletter", "settings": {}},
+    "instagram": {"type": "instagram", "settings": {}},
+    "faq": {"type": "faq", "settings": {}}
+  },
+  "order": [
+    "hero",
+    "why",
+    "categories",
+    "featured",
+    "lookbook",
+    "video",
+    "reviews",
+    "testimonials",
+    "timeline",
+    "secure",
+    "newsletter",
+    "instagram",
+    "faq"
+  ]
+}

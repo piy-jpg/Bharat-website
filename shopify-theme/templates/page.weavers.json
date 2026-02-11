@@ -1,0 +1,4 @@
+{
+  "sections": {"main": {"type": "policy-page", "settings": {"heading": "Weaver Stories", "content": "<p>Share handloom authenticity and weaver stories.</p>"}}},
+  "order": ["main"]
+}

@@ -1,0 +1,12 @@
+{
+  "sections": {
+    "main": {
+      "type": "policy-page",
+      "settings": {
+        "heading": "Blog",
+        "content": "<p>Create blog posts in Shopify to drive SEO traffic.</p>"
+      }
+    }
+  },
+  "order": ["main"]
+}

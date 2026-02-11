@@ -1,0 +1,18 @@
+<section class="container page">
+  <div class="panel" style="text-align:center;">
+    <h1>{{ section.settings.heading }}</h1>
+    <p>{{ section.settings.subheading }}</p>
+    <a class="btn" href="/pages/track-order">Track Order</a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Order Confirmation",
+  "settings": [
+    {"type": "text", "id": "heading", "label": "Heading", "default": "Order Confirmed"},
+    {"type": "text", "id": "subheading", "label": "Subheading", "default": "Your order has been placed successfully."}
+  ],
+  "presets": [{"name": "Order Confirmation"}]
+}
+{% endschema %}

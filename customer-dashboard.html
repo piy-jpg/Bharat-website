@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Account | Bharat Sarees</title>
+  <meta name="description" content="Customer dashboard for Bharat Sarees orders and profile." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-badge"></span>
+        Bharat Sarees
+      </a>
+      <nav class="nav-links">
+        <a href="essentials.html">Essentials</a>
+        <a href="ready-to-wear.html">Ready To Wear Sarees</a>
+        <a href="collections.html">Collections</a>
+        <a href="sudathi-gold.html">Bharat Gold</a>
+        <a href="silk-saree-sale.html">Silk Saree Sale</a>
+        <a href="indian-heritage.html">Indian Heritage</a>
+        <a href="sarees-saturday.html">Sarees Saturday</a>
+        <a href="celebrity-sarees.html">Celebrity Sarees</a>
+        <a href="sale.html">Sale</a>
+        <a href="shark-tank.html">Shark Tank</a>
+        <a href="valentines-day.html">Valentine's Day</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle>
+          <span class="theme-icon sun" aria-hidden="true"></span>
+          <span class="theme-icon moon" aria-hidden="true"></span>
+          <span class="theme-dot"></span>
+          <span class="theme-track"></span>
+        </button>
+        <a class="btn secondary" href="wishlist.html">Wishlist</a>
+        <a class="btn secondary" href="cart.html">Cart</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page">
+    <div class="section-title">
+      <h1>My Account</h1>
+      <div>Manage your orders, wishlist, and profile.</div>
+    </div>
+
+    <div class="dashboard-grid">
+      <div>
+        <div class="dashboard-cards">
+          <div class="dashboard-card">
+            <strong>3</strong>
+            <span>Orders placed</span>
+          </div>
+          <div class="dashboard-card">
+            <strong>2</strong>
+            <span>Delivered</span>
+          </div>
+          <div class="dashboard-card">
+            <strong>1</strong>
+            <span>In transit</span>
+          </div>
+        </div>
+
+        <div class="dashboard-panel" style="margin-bottom:16px;">
+          <div><strong>Account</strong></div>
+          <div data-customer-name style="font-weight:600; margin-top:6px;">Welcome</div>
+          <div data-customer-email class="muted"></div>
+          <div class="pill-row">
+            <a class="btn secondary" href="track-order.html">Track an Order</a>
+            <a class="btn secondary" href="wishlist.html">View Wishlist</a>
+            <a class="btn secondary" href="cart.html">Go to Cart</a>
+            <button class="btn" type="button" data-logout>Logout</button>
+          </div>
+        </div>
+
+        <div class="dashboard-panel" style="margin-bottom:16px;">
+          <h3>Recent Orders</h3>
+          <div data-customer-orders class="muted">No orders found yet.</div>
+        </div>
+
+        <div class="dashboard-panel">
+          <h3>Delivery Progress</h3>
+          <div class="order-timeline">
+            <div class="order-step"><span></span>Order confirmed</div>
+            <div class="order-step"><span></span>Stitched & packed</div>
+            <div class="order-step"><span></span>Dispatched</div>
+            <div class="order-step"><span></span>Out for delivery</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="dashboard-panel" style="margin-bottom:16px;">
+          <h3>Saved Address</h3>
+          <p class="muted">Add your preferred delivery address for faster checkout.</p>
+          <button class="btn secondary">Add Address</button>
+        </div>
+        <div class="dashboard-panel" style="margin-bottom:16px;">
+          <h3>Exclusive Drops</h3>
+          <p class="muted">Get early access to Saturday drops and festive edits.</p>
+          <button class="btn">Notify Me</button>
+        </div>
+        <div class="dashboard-panel">
+          <h3>Support</h3>
+          <p class="muted">Need help with an order or a return?</p>
+          <div class="pill-row">
+            <a class="btn secondary" href="track-order.html">Track Order</a>
+            <a class="btn secondary" href="refund-policy.html">Return Policy</a>
+            <a class="btn secondary" href="contact.html">Contact Support</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

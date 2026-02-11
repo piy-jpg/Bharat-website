@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment Settings | Bharat Sarees</title>
+  <meta name="description" content="Admin payment settings for Bharat Sarees." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-badge"></span>
+        Bharat Sarees
+      </a>
+      <nav class="nav-links">
+        <a href="essentials.html">Essentials</a>
+        <a href="ready-to-wear.html">Ready To Wear Sarees</a>
+        <a href="collections.html">Collections</a>
+        <a href="sudathi-gold.html">Bharat Gold</a>
+        <a href="silk-saree-sale.html">Silk Saree Sale</a>
+        <a href="indian-heritage.html">Indian Heritage</a>
+        <a href="sarees-saturday.html">Sarees Saturday</a>
+        <a href="celebrity-sarees.html">Celebrity Sarees</a>
+        <a href="sale.html">Sale</a>
+        <a href="shark-tank.html">Shark Tank</a>
+        <a href="valentines-day.html">Valentine's Day</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" href="login.html" aria-label="Login">
+  <svg class="icon-user" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5Z" />
+  </svg>
+</a>
+
+        <button class="theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle>
+          <span class="theme-icon sun" aria-hidden="true"></span>
+          <span class="theme-icon moon" aria-hidden="true"></span>
+          <span class="theme-dot"></span>
+          <span class="theme-track"></span>
+        </button>
+        <a class="btn secondary" href="index.html">Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page">
+    <div class="section-title">
+      <h1>Payment Settings</h1>
+      <div>Admin-only configuration (stored locally)</div>
+    </div>
+
+    <div class="panel" style="margin-bottom:16px;">
+      These settings are stored in your browser for demo/testing. For production, move them to a secure backend.
+    </div>
+
+    <form class="panel" data-settings-form>
+      <h3>Razorpay</h3>
+      <div class="form-grid">
+        <label class="input-block">Key ID<input type="text" name="razorpayKeyId" placeholder="rzp_test_..." required></label>
+        <label class="input-block">Key Secret<input type="password" name="razorpayKeySecret" placeholder="********" required></label>
+        <label class="input-block">Mode
+          <select name="razorpayMode" required>
+            <option>Test</option>
+            <option>Live</option>
+          </select>
+        </label>
+      </div>
+
+      <h3 style="margin-top:18px;">Paytm</h3>
+      <div class="form-grid">
+        <label class="input-block">Merchant ID<input type="text" name="paytmMerchantId" placeholder="MID..." required></label>
+        <label class="input-block">Merchant Key<input type="password" name="paytmMerchantKey" placeholder="********" required></label>
+        <label class="input-block">Mode
+          <select name="paytmMode" required>
+            <option>Test</option>
+            <option>Live</option>
+          </select>
+        </label>
+      </div>
+
+      <h3 style="margin-top:18px;">OTP Provider (COD)</h3>
+      <div class="form-grid">
+        <label class="input-block">Provider
+          <select name="otpProvider" required>
+            <option>MSG91</option>
+            <option>Twilio</option>
+            <option>Textlocal</option>
+          </select>
+        </label>
+        <label class="input-block">API Key<input type="password" name="otpApiKey" placeholder="********" required></label>
+      </div>
+
+      <div style="margin-top:16px; display:flex; gap:12px;">
+        <button class="btn" type="submit">Save Settings</button>
+        <button class="btn secondary" type="button" data-settings-reset>Reset</button>
+      </div>
+    </form>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

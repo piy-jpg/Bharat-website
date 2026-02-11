@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wishlist | Bharat Sarees</title>
+  <meta name="description" content="Your saved sarees and wishlist items." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-badge"></span>
+        Bharat Sarees
+      </a>
+      <nav class="nav-links">
+        <a href="essentials.html">Essentials</a>
+        <a href="ready-to-wear.html">Ready To Wear Sarees</a>
+        <a href="collections.html">Collections</a>
+        <a href="sudathi-gold.html">Bharat Gold</a>
+        <a href="silk-saree-sale.html">Silk Saree Sale</a>
+        <a href="indian-heritage.html">Indian Heritage</a>
+        <a href="sarees-saturday.html">Sarees Saturday</a>
+        <a href="celebrity-sarees.html">Celebrity Sarees</a>
+        <a href="sale.html">Sale</a>
+        <a href="shark-tank.html">Shark Tank</a>
+        <a href="valentines-day.html">Valentine's Day</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle>
+          <span class="theme-icon sun" aria-hidden="true"></span>
+          <span class="theme-icon moon" aria-hidden="true"></span>
+          <span class="theme-dot"></span>
+          <span class="theme-track"></span>
+        </button>
+        <input class="input" type="text" placeholder="Search" data-search />
+        <a class="icon-btn" href="login.html" aria-label="Login">
+  <svg class="icon-user" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5Z" />
+  </svg>
+</a>
+        <a class="btn secondary" href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+        <a class="btn secondary" href="wishlist.html">Wishlist (<span data-wishlist-count>0</span>)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page">
+    <div class="section-title">
+      <h1>Wishlist</h1>
+      <div><span data-wishlist-count>0</span> items</div>
+    </div>
+
+    <div class="wishlist-controls">
+      <div class="panel" style="margin-bottom:0;">
+        Save your favorite sarees and move them to cart anytime.
+      </div>
+      <div class="wishlist-actions">
+        <button class="btn secondary" data-wishlist-share>Share Wishlist</button>
+        <div class="wishlist-sort">
+          <label for="wishlist-sort">Sort by</label>
+          <select id="wishlist-sort" data-wishlist-sort>
+            <option value="new">Newest</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+      <p class="wishlist-hint">Price drop badges appear when an item’s price is 25%+ lower than MRP.</p>
+    </div>
+
+    <div class="grid" data-wishlist-grid></div>
+    <div class="panel" data-wishlist-empty style="display:none;">
+      Your wishlist is empty. <a href="collection.html">Browse sarees</a> to add your favorites.
+    </div>
+
+    <section class="saved-section">
+      <div class="section-title" style="margin-top:24px;">
+        <h2>Saved For Later</h2>
+        <div>Move back to wishlist anytime</div>
+      </div>
+      <div class="grid" data-saved-grid></div>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+{
+  "sections": {"main": {"type": "policy-page", "settings": {"heading": "About Us", "content": "<p>Tell your brand story here.</p>"}}},
+  "order": ["main"]
+}

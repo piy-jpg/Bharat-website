@@ -1,0 +1,4 @@
+{
+  "sections": {"main": {"type": "policy-page", "settings": {"heading": "Privacy Policy", "content": "<p>We protect customer data and never sell information.</p>"}}},
+  "order": ["main"]
+}

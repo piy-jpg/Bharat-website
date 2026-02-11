@@ -1,0 +1,44 @@
+<section class="container page">
+  <div class="breadcrumbs">{{ product.vendor }} / {{ product.title }}</div>
+  <div class="two-col">
+    <div>
+      <div class="gallery zoom-gallery">
+        {% for image in product.images limit: 8 %}
+          <img src="{{ image | image_url }}" alt="{{ product.title }}" />
+        {% endfor %}
+      </div>
+      <div class="panel" style="margin-top:16px;">
+        <h3>Fabric & Care</h3>
+        <p>{{ product.metafields.custom.fabric | default: 'Premium handloom fabric' }}</p>
+        <p>{{ product.metafields.custom.care | default: 'Dry clean only' }}</p>
+      </div>
+    </div>
+    <div>
+      <h1>{{ product.title }}</h1>
+      <p>{{ product.vendor }} • {{ product.rating }}★</p>
+      <div class="price">
+        <span>{{ product.price | money }}</span>
+        {% if product.compare_at_price > product.price %}<del>{{ product.compare_at_price | money }}</del>{% endif %}
+      </div>
+      <p style="margin-top:12px;">{{ product.description }}</p>
+      <div class="pill-row">
+        <span class="chip">Delivery ETA: 2-4 days (metro)</span>
+        <span class="chip">COD Available</span>
+      </div>
+      <form method="post" action="{{ routes.cart_add_url }}">
+        <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+        <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:16px;">
+          <button class="btn" type="submit">Add to Cart</button>
+          <a class="btn secondary" href="https://wa.me/919000000000" target="_blank" rel="noreferrer">WhatsApp Order</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Product Main",
+  "settings": []
+}
+{% endschema %}

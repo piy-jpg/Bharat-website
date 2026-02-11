@@ -1,0 +1,4 @@
+{
+  "sections": {"main": {"type": "policy-page", "settings": {"heading": "Terms & Conditions", "content": "<p>By using this site, you agree to our terms.</p>"}}},
+  "order": ["main"]
+}

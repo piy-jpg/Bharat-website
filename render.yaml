@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: bharat-sarees-backend
+    env: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node index.js
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 18
+      - key: JWT_SECRET
+        generateValue: true
+      - key: OWNER_EMAIL
+        value: owner@bharatsarees.in
+      - key: OWNER_PASSWORD
+        value: Owner@12345

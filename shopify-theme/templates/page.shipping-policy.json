@@ -1,0 +1,4 @@
+{
+  "sections": {"main": {"type": "policy-page", "settings": {"heading": "Shipping Policy", "content": "<p>Orders are processed within 24-48 hours. Delivery in 2-7 days.</p>"}}},
+  "order": ["main"]
+}

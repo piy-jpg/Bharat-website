@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seller Dashboard | Bharat Sarees</title>
+  <meta name="description" content="Seller dashboard to manage orders and tracking." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="seller-page">
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-badge"></span>
+        Bharat Sarees
+      </a>
+      <nav class="nav-links">
+        <a href="essentials.html">Essentials</a>
+        <a href="ready-to-wear.html">Ready To Wear Sarees</a>
+        <a href="collections.html">Collections</a>
+        <a href="sudathi-gold.html">Bharat Gold</a>
+        <a href="silk-saree-sale.html">Silk Saree Sale</a>
+        <a href="indian-heritage.html">Indian Heritage</a>
+        <a href="sarees-saturday.html">Sarees Saturday</a>
+        <a href="celebrity-sarees.html">Celebrity Sarees</a>
+        <a href="sale.html">Sale</a>
+        <a href="shark-tank.html">Shark Tank</a>
+        <a href="valentines-day.html">Valentine's Day</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle>
+          <span class="theme-icon sun" aria-hidden="true"></span>
+          <span class="theme-icon moon" aria-hidden="true"></span>
+          <span class="theme-dot"></span>
+          <span class="theme-track"></span>
+        </button>
+        <a class="btn secondary" href="settings.html">Payment Settings</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page">
+    <div class="section-title">
+      <h1>Seller Dashboard</h1>
+      <div>Customer orders and tracking</div>
+    </div>
+
+    <div class="panel seller-profile" style="margin-bottom:16px;">
+      <div class="seller-profile-main">
+        <div>
+          <div class="seller-profile-label">Welcome</div>
+          <h2 data-seller-name>Owner</h2>
+          <div class="muted" data-seller-email></div>
+          <button class="btn secondary" type="button" data-edit-seller style="margin-top:10px;">Edit Name</button>
+        </div>
+        <div class="seller-profile-meta">
+          <div>
+            <div class="seller-profile-label">Role</div>
+            <div data-seller-role>owner</div>
+          </div>
+          <div>
+            <div class="seller-profile-label">Store</div>
+            <div>Bharat Sarees</div>
+          </div>
+          <div>
+            <div class="seller-profile-label">Last login</div>
+            <div data-seller-last-login>—</div>
+          </div>
+        </div>
+      </div>
+      <div class="muted" style="margin-top:8px;">
+        Manage orders, add tracking IDs, and notify customers via WhatsApp.
+      </div>
+    </div>
+
+    <div class="kpi-grid" data-orders-kpis style="margin-bottom:16px;">
+      <div class="kpi-card"><strong>0</strong><span>Total Orders</span></div>
+      <div class="kpi-card"><strong>0</strong><span>Paid Orders</span></div>
+      <div class="kpi-card"><strong>₹0</strong><span>Revenue</span></div>
+      <div class="kpi-card"><strong>0</strong><span>Pending Tracking</span></div>
+    </div>
+
+    <div class="panel" style="margin-bottom:16px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px; flex-wrap:wrap;">
+        <strong>Products</strong>
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+          <button class="btn secondary" type="button" data-import-products>Import Page Products</button>
+          <div class="muted" data-product-count>0 products</div>
+        </div>
+      </div>
+      <form data-product-form class="seller-form">
+        <div class="form-grid">
+          <label class="input-block">Name
+            <input class="input" type="text" name="name" required>
+          </label>
+          <label class="input-block">Price (₹)
+            <input class="input" type="number" name="price" min="0" step="1" required>
+          </label>
+          <label class="input-block">MRP (₹)
+            <input class="input" type="number" name="mrp" min="0" step="1">
+          </label>
+          <label class="input-block">Category
+            <input class="input" type="text" name="category" required>
+          </label>
+          <label class="input-block">Occasion
+            <input class="input" type="text" name="occasion">
+          </label>
+          <label class="input-block">Tag
+            <input class="input" type="text" name="tag">
+          </label>
+          <label class="input-block">Color
+            <input class="input" type="text" name="color">
+          </label>
+          <label class="input-block">Image URL
+            <input class="input" type="text" name="image" placeholder="assets/images/saree-1.svg">
+          </label>
+        </div>
+        <div class="form-grid form-grid-wide">
+          <label class="input-block input-block-wide">Description
+            <textarea class="input" name="description" rows="2"></textarea>
+          </label>
+          <label class="input-block">Fabric
+            <input class="input" type="text" name="fabric" placeholder="Fabric">
+          </label>
+          <label class="input-block">Care
+            <input class="input" type="text" name="care" placeholder="Dry clean only">
+          </label>
+          <label class="input-block input-block-wide">Gallery (comma separated URLs)
+            <input class="input" type="text" name="gallery" placeholder="assets/images/saree-1.svg, assets/images/saree-2.svg">
+          </label>
+        </div>
+        <div class="form-actions">
+          <button class="btn" type="submit">Add Product</button>
+          <button class="btn secondary" type="reset">Clear</button>
+        </div>
+      </form>
+      <div class="table" style="margin-top:12px;" data-product-list></div>
+    </div>
+
+    <div class="panel" style="margin-bottom:16px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px; flex-wrap:wrap;">
+        <strong>Navbar Links</strong>
+        <div class="muted" data-nav-count>0 links</div>
+      </div>
+      <form data-nav-form style="display:grid; gap:10px;">
+        <div style="display:grid; gap:10px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+          <label class="input-block">Label
+            <input class="input" type="text" name="label" required>
+          </label>
+          <label class="input-block">URL
+            <input class="input" type="text" name="url" placeholder="collection.html#category=Silk" required>
+          </label>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn" type="submit">Add Link</button>
+          <button class="btn secondary" type="reset">Clear</button>
+        </div>
+      </form>
+      <div class="table" style="margin-top:12px;" data-nav-list></div>
+    </div>
+
+    <div class="panel">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px; flex-wrap:wrap;">
+        <strong>Orders</strong>
+        <div class="seller-toolbar">
+          <input class="input" type="text" placeholder="Search by order, name, phone, email" data-orders-search />
+          <select class="input" data-orders-status>
+            <option value="">All Status</option>
+            <option value="created">Created</option>
+            <option value="paid">Paid</option>
+            <option value="shipped">Shipped</option>
+            <option value="delivered">Delivered</option>
+            <option value="cancelled">Cancelled</option>
+            <option value="refunded">Refunded</option>
+          </select>
+          <input class="input" type="date" data-orders-from />
+          <input class="input" type="date" data-orders-to />
+          <button class="btn secondary" data-export-orders>Export CSV</button>
+          <button class="btn secondary" data-refresh-orders>Refresh</button>
+        </div>
+      </div>
+      <div class="table" data-orders-table></div>
+      <div class="panel" style="margin-top:12px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;" data-orders-pagination>
+        <button class="btn secondary" data-page-prev>Prev</button>
+        <div data-page-info class="muted">Page 1</div>
+        <button class="btn secondary" data-page-next>Next</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

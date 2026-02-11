@@ -1,0 +1,32 @@
+<section class="section container">
+  <div class="section-title"><h2>{{ section.settings.heading }}</h2></div>
+  <div class="faq">
+    {% for block in section.blocks %}
+      <div class="faq-item">
+        <button type="button" data-faq>{{ block.settings.question }}</button>
+        <div class="faq-answer">{{ block.settings.answer }}</div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "FAQ",
+  "settings": [
+    {"type": "text", "id": "heading", "label": "Heading", "default": "FAQs"}
+  ],
+  "blocks": [
+    {
+      "type": "qa",
+      "name": "Q&A",
+      "settings": [
+        {"type": "text", "id": "question", "label": "Question", "default": "Do you provide blouse stitching?"},
+        {"type": "text", "id": "answer", "label": "Answer", "default": "We include blouse guidance and partner tailors."}
+      ]
+    }
+  ],
+  "max_blocks": 4,
+  "presets": [{"name": "FAQ"}]
+}
+{% endschema %}

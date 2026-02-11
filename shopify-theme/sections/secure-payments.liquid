@@ -1,0 +1,32 @@
+<section class="section container">
+  <div class="section-title"><h2>{{ section.settings.heading }}</h2></div>
+  <div class="secure-badges">
+    {% for block in section.blocks %}
+      {% if block.settings.image != blank %}
+        <img src="{{ block.settings.image | image_url }}" alt="{{ block.settings.label }}" />
+      {% endif %}
+    {% endfor %}
+  </div>
+  <p style="margin-top:8px;">Auto-applied coupon: <strong data-coupon-code>WELCOME10</strong></p>
+</section>
+
+{% schema %}
+{
+  "name": "Secure Payments",
+  "settings": [
+    {"type": "text", "id": "heading", "label": "Heading", "default": "Secure Payments"}
+  ],
+  "blocks": [
+    {
+      "type": "badge",
+      "name": "Badge",
+      "settings": [
+        {"type": "image_picker", "id": "image", "label": "Badge Image"},
+        {"type": "text", "id": "label", "label": "Label", "default": "Razorpay"}
+      ]
+    }
+  ],
+  "max_blocks": 5,
+  "presets": [{"name": "Secure Payments"}]
+}
+{% endschema %}
