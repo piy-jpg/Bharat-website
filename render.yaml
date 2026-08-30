@@ -2,9 +2,9 @@ services:
   - type: web
     name: bharat-sarees-backend
     env: node
-    rootDir: server
+    rootDir: backend
     buildCommand: npm install
-    startCommand: node index.js
+    startCommand: node src/index.js
     autoDeploy: true
     envVars:
       - key: NODE_VERSION

@@ -1,0 +1,14 @@
+# Dependencies and local runtime state
+node_modules/
+.env
+*.sqlite
+*.sqlite-journal
+
+# Operating-system and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Local build output
+dist/
+coverage/
